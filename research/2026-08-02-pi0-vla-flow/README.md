@@ -1,6 +1,6 @@
 # π₀：机器人怎样把“看懂任务”变成连续动作
 
-[中文完整报告](README.zh-CN.md) · [Full English report](README.en.md) · [来源清单](SOURCES.yaml)
+<p><a href="README.zh-CN.md" title="中文完整报告"><img src="../../assets/readme/guide/report-zh-lead.svg" alt="中文完整报告" width="34%" height="42" align="top"></a><a href="README.en.md" title="Full English report"><img src="../../assets/readme/guide/english.svg" alt="Full English report" width="33%" height="42" align="top"></a><a href="SOURCES.yaml" title="来源清单"><img src="../../assets/readme/guide/sources-zh.svg" alt="来源清单" width="33%" height="42" align="top"></a></p>
 
 **π₀ 对同一个动作块做 10 次欧拉更新，得到 50 步连续动作。** 在论文中的 50 Hz 平台上，机器人执行前 25 步，约 0.5 秒后重新观察场景并规划下一段动作。在 20 Hz 平台上，它执行前 16 步，约 0.8 秒后重新规划。
 
@@ -19,4 +19,12 @@
 
 核对 [openpi](https://github.com/Physical-Intelligence/openpi) 时，可以先看[实现差异](README.en.md#en-verification)。论文中的流时间 `τ` 从 0 走到 1，报告核对的代码中 `t` 从 1 走到 0，两者满足 `t = 1 − τ`。论文的跨机器人数据接口填充到 18 维，报告记录的 `Pi0Config` 默认值为 `action_dim=32`。
 
-[Physical Intelligence 项目页](https://www.pi.website/blog/pi0) · [五个机器人模型的比较](../../articles/2026-08-03-from-vision-and-instructions-to-robot-actions/README.md) · [研究目录](../README.md) · [World Model Series](../../README.md)
+<details>
+<summary>项目资料与目录</summary>
+
+- [Physical Intelligence 项目页](https://www.pi.website/blog/pi0)
+- [五个机器人模型的比较](../../articles/2026-08-03-from-vision-and-instructions-to-robot-actions/README.md)
+- [研究目录](../README.md)
+- [World Model Series](../../README.md)
+
+</details>

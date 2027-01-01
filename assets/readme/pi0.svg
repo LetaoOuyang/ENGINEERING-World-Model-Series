@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="100%" height="48">
+<title id="label">π₀</title>
+<style>
+.ink{fill:#33343b}.pen{stroke:#48547c}.number{fill:#51628a}
+.paper{fill:#f2f5fa}.edge{fill:#c9d4e5}.dot{fill:#8294b4}
+@media(prefers-color-scheme:dark){
+ .ink{fill:#edf2fa}.pen{stroke:#a8c6e9}.number{fill:#b7d1ef}
+ .paper{fill:#1a2230}.edge{fill:#394961}.dot{fill:#92aad1}
+}
+.plain,.mini,.tiny{display:none}
+@media(max-width:77px){.full{display:none}.plain{display:inline}}
+@media(max-width:63px){.plain{display:none}.mini{display:inline}}
+@media(max-width:52px){.mini{display:none}.tiny{display:inline}}
+</style>
+<defs>
+<path id="g0" d="M113 -14Q85 -14 69 1Q52 16 52 41Q52 57 58 69Q63 80 74 89Q102 93 133 96Q163 98 198 99L174 71Q186 142 191 213Q197 284 199 352Q202 420 203 482H234Q234 424 233 361Q232 298 229 236Q227 174 221 117Q216 52 188 19Q160 -14 113 -14ZM26 432 18 466Q63 497 116 511Q169 525 243 525H632L635 443L442 449H219ZM513 -15Q463 -15 433 15Q403 45 403 116Q403 165 405 225Q408 285 411 351Q414 416 417 482H479L486 143Q488 92 505 72Q521 53 549 53Q568 53 580 57Q593 61 606 68L615 51Q599 19 574 2Q548 -15 513 -15Z"/>
+<path id="g1" d="M192 -9Q153 -9 120 15Q86 39 65 92Q44 144 44 228Q44 312 65 364Q86 415 120 440Q153 464 192 464Q231 464 264 440Q298 415 319 364Q340 312 340 228Q340 144 319 92Q298 39 264 15Q231 -9 192 -9ZM192 10Q208 10 224 21Q239 32 251 57Q263 81 271 124Q278 166 278 228Q278 290 271 332Q263 373 251 398Q239 422 224 433Q208 443 192 443Q175 443 160 433Q145 422 132 398Q120 373 113 332Q106 290 106 228Q106 166 113 123Q120 81 132 56Q145 32 160 21Q175 10 192 10Z"/>
+</defs>
+<rect class="paper" width="100%" height="48"/><rect class="edge" x="0" y="15" width="1" height="18"/><svg x="50%" y="24" width="1" height="1" overflow="visible"><g class="full"><g transform="translate(13 0)"><g transform="translate(-34.496 -9) scale(0.75)"><path d="M4 8.5a8.5 8.5 0 1 1-.35 6M4 3.5v5.2h5.2M10.2 8.7L15.3 12L10.2 15.3Z" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(-8.496 5.6)"><g class="ink" transform="translate(0 0) scale(0.016 -0.016)"><use href="#g0" x="0"/><use href="#g1" x="662" y="-80"/></g></g></g></g><g class="plain"><g transform="translate(-8.496 5.6)"><g class="ink" transform="translate(0 0) scale(0.016 -0.016)"><use href="#g0" x="0"/><use href="#g1" x="662" y="-80"/></g></g></g><g class="mini"><g transform="translate(-7.168 4.725)"><g class="ink" transform="translate(0 0) scale(0.0135 -0.0135)"><use href="#g0" x="0"/><use href="#g1" x="662" y="-80"/></g></g></g><g class="tiny"><g transform="translate(-6.584 4.34)"><g class="ink" transform="translate(0 0) scale(0.0124 -0.0124)"><use href="#g0" x="0"/><use href="#g1" x="662" y="-80"/></g></g></g></svg>
+</svg>

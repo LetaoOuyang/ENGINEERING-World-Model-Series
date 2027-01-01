@@ -2,7 +2,7 @@
 
 **Letao (Theodore) Ouyang** · Market study · Research cutoff July 14, 2026 · English and Chinese editions
 
-[English edition](README.en.md) · [中文版](README.zh-CN.md) · [Ten-page deck](source-snapshot/archive/manifold-world-model-landscape/10_deck/manifold_world_model_landscape_v1_4.pptx) · [Materials](MATERIALS.md) · [Checks](AUDIT.md)
+<p><a href="README.en.md" title="English edition"><img src="../../assets/readme/guide/english-lead.svg" alt="English edition" width="23%" height="42" align="top"></a><a href="README.zh-CN.md" title="中文版"><img src="../../assets/readme/guide/chinese.svg" alt="中文版" width="17%" height="42" align="top"></a><a href="source-snapshot/archive/manifold-world-model-landscape/10_deck/manifold_world_model_landscape_v1_4.pptx" title="Ten-page deck"><img src="../../assets/readme/guide/slides.svg" alt="Ten-page deck" width="20%" height="42" align="top"></a><a href="MATERIALS.md" title="Materials"><img src="../../assets/readme/guide/files.svg" alt="Materials" width="21%" height="42" align="top"></a><a href="AUDIT.md" title="Checks"><img src="../../assets/readme/guide/checks.svg" alt="Checks" width="19%" height="42" align="top"></a></p>
 
 **Decart listed its driving API preview at US$0.02 per second.** Across the five cases, public sources documented prices, access procedures, partner tests and downloadable model materials. I found no public customer confirmation of paid production use or renewal by the research cutoff.
 
@@ -47,4 +47,12 @@ powershell -NoProfile -File `
 
 The audit checks the five inputs, source and claim counts, queries, evidence mappings and the SHA-256 digest of the deck.
 
-[Snapshot manifest](SOURCE-MANIFEST.sha256) · [Source notice](source-snapshot/NOTICE.md) · [Research](../README.md) · [World Model Series](../../README.md)
+<details>
+<summary>Sources and related research</summary>
+
+- [Snapshot manifest](SOURCE-MANIFEST.sha256)
+- [Source notice](source-snapshot/NOTICE.md)
+- [Research](../README.md)
+- [World Model Series](../../README.md)
+
+</details>

@@ -1,6 +1,6 @@
 # 从视觉与指令到机器人动作：两条正在形成的路径
 
-[中文完整文章](README.zh-CN.md) · [Full English article](README.en.md) · [路线比较图](wam-vla-two-paths-en.png)
+<p><a href="README.zh-CN.md" title="中文完整文章"><img src="../../assets/readme/guide/article-zh-lead.svg" alt="中文完整文章" width="34%" height="42" align="top"></a><a href="README.en.md" title="Full English article"><img src="../../assets/readme/guide/english.svg" alt="Full English article" width="33%" height="42" align="top"></a><a href="wam-vla-two-paths-en.png" title="路线比较图"><img src="../../assets/readme/guide/comparison-zh.svg" alt="路线比较图" width="33%" height="42" align="top"></a></p>
 
 **机器人可以在训练时学习预测未来画面，部署时只生成动作。** Fast-WAM 和 GigaWorld-Policy 都省去了部署时的未来视频生成，但两者保留的计算不同。
 
@@ -18,4 +18,11 @@
 
 [英文原文的对照分析](README.en.md#en-comparison)解释了这些设计如何影响推理时的计算与内存需求。文章依据截至 2026 年 7 月 29 日可查的[论文版本](README.en.md#en-primary-sources)。
 
-[π₀ 专题研究](../../research/2026-08-02-pi0-vla-flow/README.md) · [文章目录](../README.md) · [World Model Series](../../README.md)
+<details>
+<summary>相关研究与目录</summary>
+
+- [π₀ 专题研究](../../research/2026-08-02-pi0-vla-flow/README.md)
+- [文章目录](../README.md)
+- [World Model Series](../../README.md)
+
+</details>
