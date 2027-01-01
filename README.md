@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cover.webp" alt="Cover: World Model Series" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/ENGINEERING-World-Model-Series/main/assets/cover-mobile.webp"><img src="assets/cover.webp" alt="Cover: World Model Series" width="100%"></picture></p>
 
 # World Model Series
 
@@ -10,16 +10,8 @@
 
 For Manifold, I studied how world-model developers outside China deliver their systems. I found publicly priced APIs, access by application and components customers could host themselves. Across the five cases, I found no public statement from a customer confirming paid production use by July 14, 2026.
 
-<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Where does the prediction enter? GigaWorld-Policy can disable its video branch when the robot runs. Separate training signals from runtime costs. At 20 Hz, π₀ executes 16 of 50 planned steps before observing again. Compare the time to replan on matched hardware. I found priced APIs but no public customer confirmation of paid production use. Track access and adoption separately. I would put planning and critique beside a fast control loop, then measure end-to-end latency." width="100%" height="536" align="top"></a></p>
-
-<details>
-<summary>Full research map · 32 steps and 32 connections</summary>
-
-<p><a href="assets/route.webp"><img src="assets/route.webp" alt="Where does the prediction enter? The full network links 32 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
-
-[Read the reasoning behind each connection](docs/research-route.md)
-
-</details>
+<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/ENGINEERING-World-Model-Series/main/assets/readme/research-map-mobile.svg"><img src="assets/readme/research-map.svg" alt="Where does the prediction enter? GigaWorld-Policy can disable its video branch when the robot runs. Separate training signals from runtime costs. At 20 Hz, π₀ executes 16 of 50 planned steps before observing again. Compare the time to replan on matched hardware. I found priced APIs but no public customer confirmation of paid production use. Track access and adoption separately. I would put planning and critique beside a fast control loop, then measure end-to-end latency." width="100%" align="top"></picture></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=world-models&amp;step=A5#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Reassessing a pilot" width="54%" height="66" align="top"></a><a href="#argument-network" title="Full research map · 32 steps and 32 connections"><img src="assets/readme/outline.svg" alt="Full research map · 32 steps and 32 connections" width="46%" height="66" align="top"></a></p>
 
 ## Where the future enters
 
@@ -60,6 +52,10 @@ My recommendation for Manifold is to define what each product or service deliver
 ## How the series was built
 
 Before the first market search, I wrote a [research charter](research/2026-08-03-manifold-world-model-landscape/source-snapshot/archive/manifold-world-model-landscape/01_inputs/governance/Manifold_World_Model_Research_Project_Plan_v2.0_CN.md) that set evidence standards and four approval gates. A review of the dossiers changed the framework itself. I made every judgment about competitive overlap conditional on Manifold’s public WorldScape record.
+
+<p><a name="argument-network"></a><a href="assets/route.webp"><picture><source media="(max-width: 645px), (min-width: 768px) and (max-width: 961px)" srcset="https://raw.githubusercontent.com/LetaoOuyang/ENGINEERING-World-Model-Series/main/assets/readme/network.svg"><img src="assets/route.webp" alt="Where does the prediction enter? The full network links 32 steps of the argument. The accompanying research notes explain each connection." width="100%"></picture></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md) · [Explore the interactive map](https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=world-models&view=map#path)
 
 The [research route](docs/research-route.md) and [diagram](assets/route.webp) trace that revision and the decisions behind all three works. The [desk research](docs/desk-research.md) connects the [article](articles/README.md) and [both reports](research/README.md) to the papers and market evidence they draw on.
 
